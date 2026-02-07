@@ -1,0 +1,15 @@
+{
+  "build": {
+    "env": {
+      "VITE_API_URL": "@vite_api_url"
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=600" }
+      ]
+    }
+  ]
+}
